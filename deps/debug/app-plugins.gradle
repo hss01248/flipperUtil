@@ -15,7 +15,7 @@ buildscript{
              url  'https://maven.aliyun.com/repository/jcenter'
         }
         maven {
-             url  'https://nexus.hss01248.tech/repository/maven-releases/'
+             url  'https://artifact.timefly.art/maven/my-maven1/'
         }
 
         flatDir {

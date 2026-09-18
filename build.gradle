@@ -17,6 +17,9 @@ buildscript {
         groupId='com.github.hss01248.flipperUtil'
         versionCode = '1.8.09.13'
         isPublisToLocal=false
+        releaseUrl='https://artifact.timefly.art/maven/my-maven1/'
+        snapshotUrl='https://artifact.timefly.art/maven/my-maven1/'
+        publicUrl='https://artifact.timefly.art/repositories/my-maven1'
         // Flipper 0.109.0~0.187.0 对应 NDK 23.0.7599858
         // Maven 无 0.109.0，取同区间最早可用版本 0.110.0
         flipperVersion='0.94.1'

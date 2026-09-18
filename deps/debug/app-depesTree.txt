@@ -175,7 +175,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 
 > Configure project :aop
@@ -186,7 +186,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:aop --> com.github.hss01248.flipperUtil:aop:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -200,7 +200,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:aop-alert-dialog --> com.github.hss01248.flipperUtil:aop-alert-dialog:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -214,7 +214,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:aop-log-app-startup --> com.github.hss01248.flipperUtil:aop-log-app-startup:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -228,7 +228,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:aop-log-jsbridge --> com.github.hss01248.flipperUtil:aop-log-jsbridge:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -242,7 +242,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:aop-log-livedata --> com.github.hss01248.flipperUtil:aop-log-livedata:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -256,7 +256,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:aop-log-rx --> com.github.hss01248.flipperUtil:aop-log-rx:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -270,7 +270,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:aop-utilcode --> com.github.hss01248.flipperUtil:aop-utilcode:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -284,7 +284,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:aop-webview --> com.github.hss01248.flipperUtil:aop-webview:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -298,7 +298,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 ---->gradle.addListener(new CollectTaskTimeListener()):project ':app'
 ---->isLocal():true
@@ -347,7 +347,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:dokit --> com.github.hss01248.flipperUtil:dokit:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -361,7 +361,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:dokit-no-op --> com.github.hss01248.flipperUtil:dokit-no-op:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -376,7 +376,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:flipper --> com.github.hss01248.flipperUtil:flipper:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -390,7 +390,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:flipper-collector --> com.github.hss01248.flipperUtil:flipper-collector:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -404,7 +404,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:flipper-leakcanary --> com.github.hss01248.flipperUtil:flipper-leakcanary:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -418,7 +418,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:flipper-no-op --> com.github.hss01248.flipperUtil:flipper-no-op:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -432,7 +432,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:network --> com.github.hss01248.flipperUtil:network:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -446,7 +446,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:network-body-meta-interceptor --> com.github.hss01248.flipperUtil:network-body-meta-interceptor:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -460,7 +460,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:network-hook --> com.github.hss01248.flipperUtil:network-hook:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -474,7 +474,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:network-hooks-auth --> com.github.hss01248.flipperUtil:network-hooks-auth:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -488,7 +488,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:network-hooks-chucker --> com.github.hss01248.flipperUtil:network-hooks-chucker:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -502,7 +502,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:network-hooks-logging --> com.github.hss01248.flipperUtil:network-hooks-logging:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -516,7 +516,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:network-hooks-ssl-ignore --> com.github.hss01248.flipperUtil:network-hooks-ssl-ignore:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -530,7 +530,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:network-urlconnection --> com.github.hss01248.flipperUtil:network-urlconnection:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -544,7 +544,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:oom --> com.github.hss01248.flipperUtil:oom:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -558,7 +558,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:sensorAspect --> com.github.hss01248.flipperUtil:sensorAspect:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -572,7 +572,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:test-java --> com.github.hss01248.flipperUtil:test-java:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
@@ -585,7 +585,7 @@ ArtifactRepository : https://dl.google.com/dl/android/maven2/
 ArtifactRepository : https://maven.aliyun.com/repository/jcenter
 ArtifactRepository : https://jitpack.io
 ArtifactRepository : https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository
-ArtifactRepository : https://nexus.hss01248.tech/repository/maven-releases/
+ArtifactRepository : https://artifact.timefly.art/maven/my-maven1/
 ArtifactRepository : https://maven.aliyun.com/nexus/content/groups/public/
 配置:test-kotlin --> com.github.hss01248.flipperUtil:test-kotlin:1.7.20.03-dev.local,isLocal:true,repositoryUrl:未设置releaseUrl 
 uname:, pw:
