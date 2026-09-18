@@ -584,41 +584,53 @@ def configMaven(project) {
                             }
                             def dependenciesNode = asNode().appendNode('dependencies')
                             //会导致多出一个dependencies节点
-                            project.configurations.implementation.allDependencies.each {
-
+                            // 用 Set 去重：部分 AGP 下 implementation.allDependencies 已含 api，两边都扫避免漏掉 exclude
+                            def addedDeps = [] as Set
+                            def appendDepNode = { dep, fromConfig ->
                                 //todo 处理: implementation fileTree(dir: 'libs', include: ['*.jar'])
-                                if(it.group ==null || it.group.equals("") ){
-                                    // || it.name.equals("unspecified")
-                                    println("implementation  group name为空--忽略 ")
+                                if(dep.group ==null || dep.group.equals("") ){
+                                    // || dep.name.equals("unspecified")
+                                    println("${fromConfig}  group name为空--忽略 ")
+                                    return
+                                }
+                                def depKey = "${dep.group}:${dep.name}"
+                                if (!addedDeps.add(depKey)) {
                                     return
                                 }
                                 def dependencyNode = dependenciesNode.appendNode('dependency')
-                                dependencyNode.appendNode('groupId', it.group)
-                                dependencyNode.appendNode('artifactId', it.name)
-                                if (it.version == "unspecified") {
+                                dependencyNode.appendNode('groupId', dep.group)
+                                dependencyNode.appendNode('artifactId', dep.name)
+                                if (dep.version == "unspecified") {
                                     dependencyNode.appendNode('version', getVersionCode())
-                                    println("implementation--遇到版本号为unspecified,将project依赖转换为远程依赖--->> "
-                                     +it.group+":"+ it.name+":"+getVersionCode())
+                                    println("${fromConfig}--遇到版本号为unspecified,将project依赖转换为远程依赖--->> "
+                                     +dep.group+":"+ dep.name+":"+getVersionCode())
                                 } else {
-                                    dependencyNode.appendNode('version', it.version)
+                                    dependencyNode.appendNode('version', dep.version)
                                 }
                                 //dependencyNode.appendNode('scope', 'implementation')
                                 dependencyNode.appendNode('scope', 'compile')
-                            }
-                            project.configurations.api.allDependencies.each {
-                                //会重复生成
-                                /*def dependencyNode = dependenciesNode.appendNode('dependency')
-                                dependencyNode.appendNode('groupId', it.group)
-                                dependencyNode.appendNode('artifactId', it.name)
-                                if (it.version == "unspecified") {
-                                    dependencyNode.appendNode('version', getVersionCode())
-                                    println("api--遇到版本号为unspecified,将project依赖转换为远程依赖--->> "
-                                     +it.group+":"+ it.name+":"+getVersionCode())
-                                } else {
-                                    dependencyNode.appendNode('version', it.version)
+                                // 把 Gradle exclude 写入 POM，消费方才能生效
+                                if (dep.hasProperty('excludeRules') && !dep.excludeRules.isEmpty()) {
+                                    def exclusionsNode = dependencyNode.appendNode('exclusions')
+                                    dep.excludeRules.each { rule ->
+                                        def exclusionNode = exclusionsNode.appendNode('exclusion')
+                                        if (rule.group) {
+                                            exclusionNode.appendNode('groupId', rule.group)
+                                        }
+                                        if (rule.module) {
+                                            exclusionNode.appendNode('artifactId', rule.module)
+                                        }
+                                    }
+                                    println("${fromConfig}--写入 exclusions: ${depKey} -> ${dep.excludeRules}")
                                 }
-                                //dependencyNode.appendNode('scope', 'implementation')
-                                dependencyNode.appendNode('scope', 'api')*/
+                            }
+                            project.configurations.implementation.allDependencies.each {
+                                appendDepNode(it, 'implementation')
+                            }
+                            if (project.configurations.findByName('api') != null) {
+                                project.configurations.api.allDependencies.each {
+                                    appendDepNode(it, 'api')
+                                }
                             }
                         }
                     }
