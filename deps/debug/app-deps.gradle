@@ -17,7 +17,7 @@
              url  'https://github.com/link-u/AndroidGlideAvifDecoder/raw/master/repository'
         }
         maven {
-             url  'https://nexus.hss01248.tech/repository/maven-releases/'
+             url  'https://artifact.timefly.art/maven/my-maven1/'
         }
         maven {
              url  'https://maven.aliyun.com/nexus/content/groups/public/'
