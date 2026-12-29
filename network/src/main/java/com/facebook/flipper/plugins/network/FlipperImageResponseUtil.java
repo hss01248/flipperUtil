@@ -109,21 +109,9 @@ public final class FlipperImageResponseUtil {
     final MediaType contentType = originalBody.contentType();
     final long contentLength = originalBody.contentLength();
 
-    ResponseBody wrappedBody =
-        new ResponseBody() {
-          @Override
-          public MediaType contentType() {
-            return contentType;
-          }
-
-          @Override
-          public long contentLength() {
-            return contentLength;
-          }
-
-          @Override
-          public BufferedSource source() {
-            return Okio.buffer(
+    // 同一个 ResponseBody 的 source() 必须返回同一实例,否则预读到缓冲区的数据会丢失
+    final BufferedSource wrappedSource =
+        Okio.buffer(
                 new ForwardingSource(originalBody.source()) {
                   @Override
                   public long read(Buffer sink, long byteCount) throws IOException {
@@ -155,6 +143,22 @@ public final class FlipperImageResponseUtil {
                     return bytesRead;
                   }
                 });
+
+    ResponseBody wrappedBody =
+        new ResponseBody() {
+          @Override
+          public MediaType contentType() {
+            return contentType;
+          }
+
+          @Override
+          public long contentLength() {
+            return contentLength;
+          }
+
+          @Override
+          public BufferedSource source() {
+            return wrappedSource;
           }
         };
 

@@ -491,21 +491,8 @@ public class FlipperOkhttpInterceptor
     final boolean[] hasReported = {false};
     final boolean isSSE = response.header("Content-Type") != null && response.header("Content-Type").contains("text/event-stream");
     
-    // 创建包装的 ResponseBody
-    ResponseBody wrappedBody = new ResponseBody() {
-      @Override
-      public MediaType contentType() {
-        return originalBody.contentType();
-      }
-      
-      @Override
-      public long contentLength() {
-        return originalBody.contentLength();
-      }
-      
-      @Override
-      public BufferedSource source() {
-        return Okio.buffer(new ForwardingSource(originalBody.source()) {
+    // 同一个 ResponseBody 的 source() 必须返回同一实例,否则预读到缓冲区的数据会丢失
+    final BufferedSource wrappedSource = Okio.buffer(new ForwardingSource(originalBody.source()) {
           @Override
           public long read(Buffer sink, long byteCount) throws IOException {
             long bytesRead = super.read(sink, byteCount);
@@ -581,6 +568,22 @@ public class FlipperOkhttpInterceptor
             return bytesRead;
           }
         });
+
+    // 创建包装的 ResponseBody
+    ResponseBody wrappedBody = new ResponseBody() {
+      @Override
+      public MediaType contentType() {
+        return originalBody.contentType();
+      }
+
+      @Override
+      public long contentLength() {
+        return originalBody.contentLength();
+      }
+
+      @Override
+      public BufferedSource source() {
+        return wrappedSource;
       }
     };
     
